@@ -49,6 +49,6 @@
     "@pollyjs/persister-fs": "^6.0.5",
     "node-fetch": "^2.6.6",
     "puppeteer": "1.10.0",
-    "rollup": "^1.14.6"
+    "rollup": "^2.79.2"
   }
 }
