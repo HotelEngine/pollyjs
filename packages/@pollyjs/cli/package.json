@@ -34,7 +34,7 @@
   "devDependencies": {
     "npm-run-all": "^4.1.5",
     "rimraf": "^3.0.2",
-    "rollup": "^1.14.6"
+    "rollup": "^4.59.0"
   },
   "bin": {
     "polly": "./bin/cli.js"
