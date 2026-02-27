@@ -57,6 +57,6 @@
   "devDependencies": {
     "@pollyjs/adapter": "^6.0.4",
     "@pollyjs/persister": "^6.0.5",
-    "rollup": "^1.14.6"
+    "rollup": "^4.59.0"
   }
 }
