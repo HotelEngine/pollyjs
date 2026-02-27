@@ -51,6 +51,6 @@
     "@pollyjs/core": "^6.0.5",
     "@pollyjs/persister-local-storage": "^6.0.5",
     "@pollyjs/persister-rest": "^6.0.5",
-    "rollup": "^1.14.6"
+    "rollup": "^2.80.0"
   }
 }
