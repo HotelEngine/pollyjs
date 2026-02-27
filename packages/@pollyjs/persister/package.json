@@ -49,6 +49,6 @@
   },
   "devDependencies": {
     "har-validator": "^5.1.5",
-    "rollup": "^1.14.6"
+    "rollup": "^4.59.0"
   }
 }
